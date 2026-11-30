@@ -1,5 +1,7 @@
 # Dataset construction
 
+<p align="center"><img src="../assets/pipeline.png" width="90%"></p>
+
 ```bash
 bash run_pipeline.sh --aihub_dir /path/to/aihub_download --split train
 bash run_pipeline.sh --split train --from 5 --to 8      # run a range of stages
