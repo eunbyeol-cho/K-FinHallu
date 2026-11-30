@@ -109,6 +109,11 @@ bash run_pipeline.sh --aihub_dir /path/to/aihub_download --split train \
 The default (`gpt-4o`, `gpt-5-mini`) follows the paper. See
 [`dataset_creation/README.md`](dataset_creation/README.md).
 
+## Notes
+
+- `false_acceptance` turns keep a placeholder passage (`<id>_similar_placeholder`); evaluation uses `negative_context_ids` instead.
+- In the training split, 61 `false_refusal` turns were already refusals and have no `hallucinated_answer`, so their hallucination-mode samples show `None` as the answer. The paper's SFT models were trained on this data as is.
+
 ## License
 
 Code and annotations: [CC BY-NC 4.0](LICENSE). AI-Hub source data: AI-Hub terms of use
