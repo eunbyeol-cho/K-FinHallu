@@ -17,12 +17,10 @@ history, the retrieved documents and the current response, and classifies the re
 | Test  | 202 | 404 | 808 |
 | Train | 1,312 | 1,312 | 2,624 |
 
-We first generate faithful (hallucination-free) dialogues of 4–8 turns and then inject hallucinations
-into them. For the test split, GPT-4o and Gemini-2.5-Flash each inject into every one of the 202 base
-dialogues (202 x 2 = 404 hallucinated samples). Each sample is truncated at its injection turn, so the
-hallucination is always on the final turn and the preceding history is faithful. Pairing each
-hallucinated sample with its unmodified counterpart gives 404 faithful samples, 808 in total. The
-training split follows the same scheme with GPT-4o only (1,312 base dialogues, 2,624 samples).
+Faithful dialogues are generated first, and hallucinations are injected into them. Each test
+dialogue is injected by both GPT-4o and Gemini-2.5-Flash (202 × 2 = 404) and truncated at the
+injection turn; each sample is paired with its faithful counterpart (808 in total). The training
+split uses GPT-4o only.
 
 ## Repository structure
 
