@@ -10,6 +10,8 @@ answerability: *Contradictory*, *Unverifiable*, *Irrelevance* and *False Refusal
 documents contain the answer, and *False Acceptance* when they do not. A detector reads the dialogue
 history, the retrieved documents and the current response, and classifies the response.
 
+<p align="center"><img src="assets/taxonomy.png" width="90%"></p>
+
 | Split | Base dialogues | Records | Evaluation samples |
 |-------|---------------:|--------:|-------------------:|
 | Test  | 202 | 404 | 808 |
