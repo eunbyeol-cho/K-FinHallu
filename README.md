@@ -2,7 +2,7 @@
 
 **A Hallucination Detection Benchmark for Multi-Turn RAG in Korean Finance** (Findings of EMNLP 2026)
 
-[[Paper]](https://arxiv.org/abs/2605.29523)
+[[Paper]](https://aclanthology.org/2026.findings-emnlp.2053/) [[arXiv]](https://arxiv.org/abs/2605.29523)
 
 K-FinHallu is a benchmark for detecting hallucinations in multi-turn RAG dialogues grounded in
 authentic Korean financial documents. Hallucinations are injected under a taxonomy based on context
@@ -120,10 +120,13 @@ Code and annotations: [CC BY-NC 4.0](LICENSE). AI-Hub source data: AI-Hub terms 
 ## Citation
 
 ```bibtex
-@article{cho2026kfinhallu,
-  title   = {K-FinHallu: A Hallucination Detection Benchmark for Multi-Turn RAG in Korean Finance},
-  author  = {Cho, Eunbyeol and Lee, Yunseung and Kim, Mirae and Yang, Jeewon and Kwak, Youngjun and Choi, Edward},
-  journal = {arXiv preprint arXiv:2605.29523},
-  year    = {2026}
+@inproceedings{cho-etal-2026-k,
+    title = "K-{F}in{H}allu: A Hallucination Detection Benchmark for Multi-Turn {RAG} in {K}orean Finance",
+    author = "Cho, Eunbyeol and Lee, Yunseung and Kim, Mirae and Yang, Jeewon and Kwak, Youngjun and Choi, Edward",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    year = "2026",
+    pages = "43718--43744",
+    url = "https://aclanthology.org/2026.findings-emnlp.2053/",
+    doi = "10.18653/2026.findings-emnlp.2053"
 }
 ```
