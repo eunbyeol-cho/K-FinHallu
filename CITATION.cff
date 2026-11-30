@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use K-FinHallu, please cite our paper."
+title: "K-FinHallu"
+url: "https://github.com/eunbyeol-cho/K-FinHallu"
+license: CC-BY-NC-4.0
+authors:
+  - family-names: Cho
+    given-names: Eunbyeol
+  - family-names: Lee
+    given-names: Yunseung
+  - family-names: Kim
+    given-names: Mirae
+  - family-names: Yang
+    given-names: Jeewon
+  - family-names: Kwak
+    given-names: Youngjun
+  - family-names: Choi
+    given-names: Edward
+preferred-citation:
+  type: conference-paper
+  title: "K-FinHallu: A Hallucination Detection Benchmark for Multi-Turn RAG in Korean Finance"
+  authors:
+    - family-names: Cho
+      given-names: Eunbyeol
+    - family-names: Lee
+      given-names: Yunseung
+    - family-names: Kim
+      given-names: Mirae
+    - family-names: Yang
+      given-names: Jeewon
+    - family-names: Kwak
+      given-names: Youngjun
+    - family-names: Choi
+      given-names: Edward
+  collection-title: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  publisher:
+    name: "Association for Computational Linguistics"
+  year: 2026
+  start: 43718
+  end: 43744
+  doi: "10.18653/2026.findings-emnlp.2053"
+  url: "https://aclanthology.org/2026.findings-emnlp.2053/"
